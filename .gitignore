@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+
+# Vite
+.vite/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Credenciais (NUNCA incluir no repo)
+*.odt
+*.pdf
+public/api/config.php
+
+# Logs de contacto (dados pessoais)
+public/api/contact_log.txt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Videos (demasiado grandes para git)
+videos/
